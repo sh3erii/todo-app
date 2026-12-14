@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="todo-container">
+    <header class="todo-header">
+      <h1>My Tasks</h1>
+      <p class="date-display">Monday, December 14</p>
+    </header>
+
+    <!-- Task Input Form -->
+    <form class="todo-form" id="todo-form">
+      <input 
+        type="text" 
+        id="todo-input" 
+        placeholder="Add a new task..." 
+        aria-label="New task"
+        required
+      >
+      <button type="submit" class="btn-add">Add</button>
+    </form>
+
+    <!-- Filter Controls -->
+    <nav class="todo-filters" aria-label="Task filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </nav>
+
+    <!-- Sample Task List -->
+    <ul class="todo-list" id="todo-list">
+      <li class="todo-item completed">
+        <label class="todo-label">
+          <input type="checkbox" checked>
+          <span class="todo-text">Set up project folder structure</span>
+        </label>
+        <button class="btn-delete" aria-label="Delete task">&times;</button>
+      </li>
+
+      <li class="todo-item">
+        <label class="todo-label">
+          <input type="checkbox">
+          <span class="todo-text">Design the CSS layout and color palette</span>
+        </label>
+        <button class="btn-delete" aria-label="Delete task">&times;</button>
+      </li>
+
+      <li class="todo-item">
+        <label class="todo-label">
+          <input type="checkbox">
+          <span class="todo-text">Write JavaScript to handle adding and deleting tasks</span>
+        </label>
+        <button class="btn-delete" aria-label="Delete task">&times;</button>
+      </li>
+    </ul>
+
+    <!-- Footer Stats -->
+    <footer class="todo-footer">
+      <span id="items-left">2 tasks left</span>
+      <button class="btn-clear" id="clear-completed">Clear Completed</button>
+    </footer>
+  </main>
+
+</body>
+</html>
